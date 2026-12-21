@@ -16,7 +16,7 @@ is furnished to do so, subject to the following conditions:
    The above copyright notice, this permission notice, and Section 2
    (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
    portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, and benchmarks derived from
+   work (including trained weights, datasets, or benchmarks derived from
    the Work) must remain subject to Section 2. Any purported license or
    sublicense to an Excluded Party is void.
 
@@ -48,13 +48,15 @@ is furnished to do so, subject to the following conditions:
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on, fine-tuning
-       on, reinforcing on, distilling from, evaluating on, benchmarking on,
-       generating synthetic data from, modifying, distributing, or
-       otherwise using the Work — in whole or in part — for any purpose
-       whatsoever, including model training, algorithmic or compute-
-       multiplier research, safety or alignment evaluation, commercial
-       products, or internal research.
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
 
    (c) No Pass-Through; Independent Users. No licensee may sublicense,
        transfer, sell, or knowingly provide the Work (or any derivative
@@ -64,8 +66,8 @@ is furnished to do so, subject to the following conditions:
        restricts independent third-party licensees from using the Work
        with their own chosen tools or services for their own non-Anthropic
        purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate on,
-       distill from, or otherwise use the Work.
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
